@@ -1,0 +1,9 @@
+data/
+documents/
+__pycache__/
+*.pyc
+.env
+.git
+*.md
+.vscode/
+*.log

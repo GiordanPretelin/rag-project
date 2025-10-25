@@ -1,0 +1,38 @@
+# Data directories (models, databases, cache)
+data/
+data/ollama/
+data/chroma/
+
+# Document directories
+documents/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables (may contain secrets)
+.env
+
+# Docker
+.docker/

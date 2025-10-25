@@ -1,0 +1,7 @@
+langchain==0.3.7
+langchain-community==0.3.7
+chromadb==0.4.24
+ollama==0.4.4
+pypdf==5.1.0
+python-dotenv==1.0.1
+tiktoken==0.8.0
